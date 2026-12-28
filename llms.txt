@@ -1,0 +1,14 @@
+# Billy's Bumble And Bumble AS
+
+- Bransje: Frisering og barbering
+- Sted: Oslo
+- E-post: post@billy´sbumbleandbumble.no
+- Telefon: 21 42 20 23
+
+## Tjenester
+
+- Klipp og frisering: Klipp og frisering hos en frisørsalong i Oslo.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
